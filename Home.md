@@ -8,4 +8,4 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 [Arquitectura](./Arquitectura)
 
-[Documentación](./Documentacion)
+[Documentación](./Documentación)
